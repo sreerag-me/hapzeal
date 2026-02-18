@@ -6,29 +6,27 @@ const Index = () => {
     <div className="min-h-screen bg-background flex flex-col items-center justify-center px-4 py-10 relative overflow-hidden">
       {/* Decorative floating shapes */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-foreground/5 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 w-96 h-96 rounded-full bg-accent/10 blur-3xl" />
-        <div className="absolute top-1/4 right-10 text-foreground/10">
-          <IceCream className="w-16 h-16 rotate-12" />
+        <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-foreground/5 blur-3xl animate-pulse-soft" />
+        <div className="absolute -bottom-32 -left-20 w-96 h-96 rounded-full bg-accent/10 blur-3xl animate-pulse-soft" style={{ animationDelay: "1.5s" }} />
+        <div className="absolute top-1/4 right-10 text-foreground/10 animate-float" style={{ "--rotate": "12deg", animationDelay: "0s" } as React.CSSProperties}>
+          <IceCream className="w-16 h-16" />
         </div>
-        <div className="absolute bottom-1/4 left-8 text-foreground/10">
-          <Cherry className="w-12 h-12 -rotate-12" />
+        <div className="absolute bottom-1/4 left-8 text-foreground/10 animate-float" style={{ "--rotate": "-12deg", animationDelay: "1s" } as React.CSSProperties}>
+          <Cherry className="w-12 h-12" />
         </div>
-        <div className="absolute top-1/2 right-1/4 text-foreground/10">
-          <CakeSlice className="w-14 h-14 rotate-6" />
+        <div className="absolute top-1/2 right-1/4 text-foreground/10 animate-float" style={{ "--rotate": "6deg", animationDelay: "2s" } as React.CSSProperties}>
+          <CakeSlice className="w-14 h-14" />
         </div>
       </div>
 
       <div className="relative z-10 flex flex-col items-center gap-7 max-w-sm w-full">
-        {/* Logo with glassmorphism ring */}
-        <div className="animate-fade-in" style={{ animationDelay: "0.1s" }}>
-          <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-full bg-card backdrop-blur-md border border-border flex items-center justify-center p-3 shadow-2xl">
-            <img
-              src={hapzealLogo}
-              alt="Hapzeal India - Ice Cream & Desserts"
-              className="w-full h-full object-contain"
-            />
-          </div>
+        {/* Logo */}
+        <div className="opacity-0 animate-scale-in" style={{ animationDelay: "0.1s" }}>
+          <img
+            src={hapzealLogo}
+            alt="Hapzeal India - Ice Cream & Desserts"
+            className="w-44 h-44 sm:w-52 sm:h-52 object-contain drop-shadow-2xl"
+          />
         </div>
 
         {/* Tagline */}
