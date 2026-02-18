@@ -36,7 +36,7 @@ const Index = () => {
           <h1 className="font-display text-foreground text-2xl sm:text-3xl font-semibold leading-snug">
             Ice Cream & Desserts
           </h1>
-          <p className="text-foreground/70 text-sm sm:text-base mt-2 font-body tracking-wide">
+          <p className="text-foreground/70 text-sm sm:text-base mt-2 font-body tracking-wide italic">
             Where your gladness meets its zeal
           </p>
         </div>
